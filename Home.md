@@ -1,8 +1,8 @@
 
-Arquitectura
+# Arquitectura
 La aplicación deberá estar diseñada siguiente un patrón arquitectónico de N-Capas hibridado con el
 patrón MVC en la línea de lo visto en las sesión de la laboratorio sobre Diseño Arquitectónico.
-Capa de Presentación
+# Capa de Presentación
 Deberán emplearse los siguientes recursos JSF como mínimo:
 • Managed Beans: Emplear face-config.xml.
 • Reglas de navegación. Emplear face-config.xml
@@ -10,10 +10,10 @@ Deberán emplearse los siguientes recursos JSF como mínimo:
 • Uso del método de validación adecuado en formularios.
 • Empleo coherente de plantillas en orden a reducir la duplicidad de código JSF.
 • Uso de etiquetas Primefaces siempre que sea posible.
-Capa de Negocio
+# Capa de Negocio
 En la capa de negocio deberá seguirse un diseño basado en interfaces de servicios empleando los
 patrones Facade y Factory.
-Persistencia
+# Persistencia
 Es obligatorio el empleo del SGBD Hypersonic y por lo tanto la creación y rellenado de la base de datos
 de nuestra aplicación a través del archivo LocalDB.script de la carpeta data del proyecto.
 Sí es obligatorio que la aplicación se entregue con algún mecanismo de inicialización (un script SQL)
